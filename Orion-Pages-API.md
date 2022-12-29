@@ -7,7 +7,7 @@ Now navigate to they website that you need to use the Orion Pages api on.
 
 You can use some code like this to create a basic IDE that let's you deploy to Orion Pages:
 
-`<h5>Input HTML Code To Be Deployed To Orion Pages</h5>`
+`<h5>Input HTML Code To Be Deployed To Orion Pages</h5>
 
 `<input id="text"></input>`
 
